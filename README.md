@@ -19,8 +19,9 @@ It includes full **CRUD operations**, **search functionality**, **CSV/XLS export
 
 ## ⚙️ System Requirements
 
-- PHP ≥ 8.1  
+- PHP ≥ 8.2  
 - Composer  
+- Laravel 12  
 - Laravel Installer  
 - MySQL or MariaDB  
 - Node.js (for Tailwind build)
@@ -32,5 +33,5 @@ It includes full **CRUD operations**, **search functionality**, **CSV/XLS export
 Clone the repository:
 
 ```bash
-git clone https://github.com/fredrickmwendwa/OrgConnect.git
-cd OrgConnect
+git clone https://github.com/fredrickmwendwa/orgconnect.git
+cd orgconnect
